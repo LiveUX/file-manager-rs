@@ -1,0 +1,11 @@
+[package]
+name = "liveux-file-manager"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency Rust backend engine for the LiveUX FileManager HTTP Protocol — framework-agnostic core compatible with Axum, Actix-web, Tower, Rocket, and OpenDAL, with 12 embedded UI languages and symlink-confined storage."
+repository = "https://github.com/LiveUX/file-manager-rs"
+keywords = ["file-manager", "dam", "storage", "http", "liveux"]
+categories = ["web-programming::http-server", "filesystem"]
+
+[dependencies]
