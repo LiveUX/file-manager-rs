@@ -16,7 +16,13 @@
 ```bash
 cargo test
 cargo run --example http_server
+# Open http://127.0.0.1:8098/ in your browser for the built-in interactive FileManager & Form Picker UI!
 ```
+
+## Supported Protocol Features (Zero Dependencies)
+
+- **All 20 `/api/action` commands:** `createFolder`, `rename`, `clone`, `move`, `bulkMove`, `delete`, `restoreTrash`, `purgeTrash`, `emptyTrash`, `saveMetadata`, `saveFileMetadata`, `togglePin`, `extractZip`, `createShareLink`, `suggestFileMetadata`, `quotaDetails`, `clearCache`, `checkUsage`, `abortUpload`, `importUrl` (SSRF-safe disabled by default).
+- **Pure-Rust zero-dep primitives:** SHA-256 + HMAC-SHA256 expiring `/share` tokens, CRC-32 ZIP builder & extractor (`/zip`, `extractZip`), recursive-descent JSON parser, chunked `/upload`, `/image-edit`, metadata & focal point persistence, and 12 embedded UI languages (`include_str!`).
 
 Connect `@liveux/file-manager` on the frontend:
 ```ts
